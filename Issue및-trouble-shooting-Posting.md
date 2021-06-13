@@ -6,6 +6,7 @@
 회원가입
 - [유지보수하기 좋은 코드 및 확장성을 고려한 설계에 관한 고찰](https://junghyungil.tistory.com/158?category=953012) / Hyung1Jung
 - [Profile](https://junghyungil.tistory.com/159?category=892281) / Hyung1Jung
+- [log4j vs Lockback vs log4j2, 프로젝트에 무엇을 적용하는게 좋을까?](https://junghyungil.tistory.com/160?category=892281)
 
 로그인
 - [스케일 업(Scale-up) vs 스케일 아웃(Scale-out)](https://junghyungil.tistory.com/151?category=952148) / Hyung1Jung
