@@ -13,6 +13,6 @@
 
 로그인 Session을 외부 Storage로 관리하기 위해 Redis 적용
 - [Redis vs memcached vs RDBMS](https://junghyungil.tistory.com/165)
-- [Redis(Remote dictionary server)란?(https://junghyungil.tistory.com/162)
+- [Redis(Remote dictionary server)란?](https://junghyungil.tistory.com/162)
 
 
