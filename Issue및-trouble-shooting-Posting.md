@@ -10,8 +10,6 @@
 
 로그인
 - [사용자가 늘어나면 서버를 어떻게 확장해야할까? 스케일 업(Scale-up) vs 스케일 아웃(Scale-out)](https://junghyungil.tistory.com/151?category=952148)
-
-로그인 Session을 외부 Storage로 관리하기 위해 Redis 적용
 - [Redis vs memcached vs RDBMS](https://junghyungil.tistory.com/165)
 - [Redis(Remote dictionary server)란?](https://junghyungil.tistory.com/162)
 
