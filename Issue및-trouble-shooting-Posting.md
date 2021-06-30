@@ -25,7 +25,7 @@
 - [커널 수준의 쓰레드 vs 사용자 수준의 쓰레드](https://junghyungil.tistory.com/132)
 - [Filter와 Interceptor](https://junghyungil.tistory.com/123)
 - [Dispatcher Servlet이란?, Servlet & Spring Web MVC](https://junghyungil.tistory.com/119)
-그 외 다수 : [인생을 코딩하다.](https://junghyungil.tistory.com/119)
+- [그 외](https://junghyungil.tistory.com/119)
 
 
 
