@@ -17,7 +17,6 @@
 
 그 외 프로젝트를 하며 공부헀던 것들
 - [커넥션 풀을 사용하지 않았을때 발생하는 "비용"은 구체적으로 어떤 비용일까?](https://junghyungil.tistory.com/129)
-- [Spring Profile](https://junghyungil.tistory.com/159)
 - [싱글톤 패턴은 객체가 단 1개만 생성되는 것을 보장할까? 및 자바에서 싱글톤을 구현하는 패턴들 (멀티쓰레드 환경에서 본 관점)](https://junghyungil.tistory.com/150)
 - [프로세스 간 통신(Inter-Process Communication,IPC)](https://junghyungil.tistory.com/146)
 - [메모리 누수(Memory Leak)란?](https://junghyungil.tistory.com/133)
