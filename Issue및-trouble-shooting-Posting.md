@@ -14,6 +14,12 @@
 - [Redis(Remote dictionary server)란?](https://junghyungil.tistory.com/162)
 - [Redis 연동하기 및 Spring Boot Redis Docs 살펴보기](https://junghyungil.tistory.com/166)
 
+AWS S3 이미지 업로드
+
+젠킨스 CI 구축
+- [CI란?, 어떤 CI 도구를 사용할까?](https://junghyungil.tistory.com/167)
+- [젠킨스란? 젠킨스를 이용해 CI 자동화하기, 슬랙 연동](https://junghyungil.tistory.com/168)
+- [젠킨스와 슬랙 연동하여 알람받기](https://junghyungil.tistory.com/169)
 
 그 외 프로젝트를 하며 공부헀던 것들
 - [커넥션 풀을 사용하지 않았을때 발생하는 "비용"은 구체적으로 어떤 비용일까?](https://junghyungil.tistory.com/129)
