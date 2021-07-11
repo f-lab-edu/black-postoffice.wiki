@@ -24,7 +24,7 @@
 - [젠킨스와 슬랙 연동하여 알람받기](https://junghyungil.tistory.com/169)
 
 그 외 프로젝트를 하며 공부헀던 것들
-- [그 외](https://junghyungil.tistory.com/119)
+- [그 외](https://github.com/Hyung1Jung/LearnKit)
 
 
 
