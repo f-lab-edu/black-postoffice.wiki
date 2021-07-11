@@ -14,7 +14,8 @@
 - [Redis(Remote dictionary server)란?](https://junghyungil.tistory.com/162)
 - [Redis 연동하기 및 Spring Boot Redis Docs 살펴보기](https://junghyungil.tistory.com/166)
 
-AWS S3 이미지 업로드
+회원정보 수정
+- [프로필 이미지 AWS S3에 업로드]() ~작성중
 
 젠킨스 CI 구축
 - [CI란?, 어떤 CI 도구를 사용할까?](https://junghyungil.tistory.com/167)
