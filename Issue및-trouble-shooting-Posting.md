@@ -24,6 +24,9 @@
 - [젠킨스란? 젠킨스를 이용해 CI 자동화하기, 슬랙 연동](https://junghyungil.tistory.com/168)
 - [젠킨스와 슬랙 연동하여 알람받기](https://junghyungil.tistory.com/169)
 
+서버 셋팅 및 성능 튜닝
+[서버 성능 튜닝 및 서버를 어떻게 셋팅할까?](https://junghyungil.tistory.com/172)
+
 그 외 프로젝트를 하며 공부헀던 것들
 - [그 외](https://github.com/Hyung1Jung/LearnKit)
 
