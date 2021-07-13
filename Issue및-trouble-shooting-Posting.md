@@ -25,7 +25,7 @@
 - [젠킨스와 슬랙 연동하여 알람받기](https://junghyungil.tistory.com/169)
 
 서버 셋팅 및 성능 튜닝
-[서버 성능 튜닝 및 서버를 어떻게 셋팅할까?](https://junghyungil.tistory.com/172)
+- [서버 성능 튜닝 및 서버를 어떻게 셋팅할까?](https://junghyungil.tistory.com/172)
 
 그 외 프로젝트를 하며 공부헀던 것들
 - [그 외](https://github.com/Hyung1Jung/LearnKit)
