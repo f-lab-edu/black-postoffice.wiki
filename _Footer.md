@@ -1,0 +1,1 @@
+[kotlin에서 lombok이 필요할까? Data Class와 비교하여 고찰](https://junghyungil.tistory.com/157?category=900222)
